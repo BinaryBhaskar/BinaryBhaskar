@@ -13,18 +13,21 @@
 
 I'm **Bhaskar**, an Android developer and product builder from Raigarh, India. Most of my time goes into writing **Kotlin**, designing with **Jetpack Compose**, and figuring out how to make software feel effortless.
 
-I founded **[Amurot](https://amurot.com)** to build calm, fast tools that solve real problems, starting with **[Linkerly](https://linkerly.amurot.com)**. I'm also a **Smart India Hackathon 2025 national winner** with Team Data CodeBlitz.
+I founded **[Amurot](https://amurot.com)** to build calm, fast tools that solve real problems, with two apps live on Google Play: **[Ebbly](https://ebbly.amurot.com)** and **[Linkerly](https://linkerly.amurot.com)**. I'm also a **Smart India Hackathon 2025 national winner** with Team Data CodeBlitz.
 
-<img src="./assets/highlights.svg" width="100%" alt="Highlights: SIH 2025 National Winner, Linkerly live on Google Play, Founder of Amurot, B.Tech IT at GGV" />
+<img src="./assets/highlights.svg" width="100%" alt="Highlights: SIH 2025 National Winner, Ebbly and Linkerly live on Google Play, Founder of Amurot, B.Tech IT at GGV" />
 
 <img src="./assets/section-building.svg" width="100%" alt="02. Building" />
 
 <p>
+  <a href="https://ebbly.amurot.com"><img src="./assets/card-ebbly.svg" width="49%" alt="Ebbly: a private subscription and bill tracker for Android" /></a>
   <a href="https://linkerly.amurot.com"><img src="./assets/card-linkerly.svg" width="49%" alt="Linkerly: a private, local-first bookmark manager for Android" /></a>
+</p>
+<p>
   <a href="https://amurot.com"><img src="./assets/card-amurot.svg" width="49%" alt="Amurot: an independent software studio" /></a>
 </p>
 
-<sub>Get Linkerly on <a href="https://play.google.com/store/apps/details?id=com.amurot.linkerly">Google Play</a> · Amurot on <a href="https://www.youtube.com/@amurotlabs">YouTube</a> and <a href="https://github.com/amurot-labs">GitHub</a></sub>
+<sub>Get Ebbly on <a href="https://play.google.com/store/apps/details?id=com.amurot.ebbly">Google Play</a> · Get Linkerly on <a href="https://play.google.com/store/apps/details?id=com.amurot.linkerly">Google Play</a> · Amurot on <a href="https://www.youtube.com/@amurotlabs">YouTube</a> and <a href="https://github.com/amurot-labs">GitHub</a></sub>
 
 <img src="./assets/section-stack.svg" width="100%" alt="03. Stack" />
 
