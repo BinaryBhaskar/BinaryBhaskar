@@ -25,12 +25,12 @@ Get [Linkerly](https://play.google.com/store/apps/details?id=com.amurot.linkerly
 
 ## What I work with
 
-| | |
-| :-- | :-- |
-| Languages | Kotlin, Java, C++, Python, SQL |
-| Android | Jetpack Compose, Material 3, Kotlin Multiplatform, Coroutines and Flow, Koin, Room |
-| Approach | Clean architecture, offline first, MVVM |
-| Tools | Android Studio, Gradle, Git, Firebase, Figma |
+<table>
+  <tr><th align="left">Languages</th><td>Kotlin, Java, C++, Python, SQL</td></tr>
+  <tr><th align="left">Android</th><td>Jetpack Compose, Material 3, Kotlin Multiplatform, Coroutines and Flow, Koin, Room</td></tr>
+  <tr><th align="left">Approach</th><td>Clean architecture, offline first, MVVM</td></tr>
+  <tr><th align="left">Tools</th><td>Android Studio, Gradle, Git, Firebase, Figma</td></tr>
+</table>
 
 ## On GitHub
 
