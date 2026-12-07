@@ -21,7 +21,7 @@ I founded [Amurot](https://amurot.com) to make calm, private tools. Two of them 
 </p>
 <a href="https://amurot.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-amurot-dark.svg" /><img src="./assets/card-amurot.svg" width="100%" alt="Amurot: the independent studio behind both apps. Calm, private software for Android." /></picture></a>
 
-Get [Linkerly](https://play.google.com/store/apps/details?id=com.amurot.linkerly) and [Ebbly](https://play.google.com/store/apps/details?id=com.amurot.ebbly) on Google Play. Amurot is also on [YouTube](https://www.youtube.com/@amurotlabs) and [GitHub](https://github.com/amurot-labs).
+Get [Linkerly](https://play.google.com/store/apps/details?id=com.amurot.linkerly) and [Ebbly](https://play.google.com/store/apps/details?id=com.amurot.ebbly) on Google Play. Amurot is also on [YouTube](https://www.youtube.com/@amurotlabs), [Instagram](https://www.instagram.com/amurotlabs/) and [GitHub](https://github.com/amurot-labs).
 
 ## What I work with
 
