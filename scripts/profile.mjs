@@ -12,17 +12,36 @@ const USER = "binarybhaskar";
 const here = (p) => new URL(p, import.meta.url);
 const b64 = async (p) => (await readFile(here(p))).toString("base64");
 
-const C = {
-  paper: "#f2f3f5",
-  card: "#ffffff",
-  line: "#dcdfe5",
-  lineStrong: "#c0c5cf",
-  ink: "#15171c",
-  muted: "#505663",
-  dim: "#6b7280",
-  linkerly: "#e2e9f8",
-  ebbly: "#e6f4cd",
+// Every image is drawn twice. GitHub shows the one that matches the visitor's theme.
+const THEMES = {
+  light: {
+    suffix: "",
+    paper: "#f2f3f5",
+    card: "#ffffff",
+    line: "#dcdfe5",
+    lineStrong: "#c0c5cf",
+    ink: "#15171c",
+    muted: "#505663",
+    dim: "#6b7280",
+    linkerly: "#e2e9f8",
+    ebbly: "#e6f4cd",
+    levels: ["#e4e6eb", "#b4b9c4", "#7d8492", "#454b58", "#15171c"],
+  },
+  dark: {
+    suffix: "-dark",
+    paper: "#191c22",
+    card: "#15171c",
+    line: "#2c313a",
+    lineStrong: "#434a56",
+    ink: "#f2f3f5",
+    muted: "#a9afbb",
+    dim: "#8a909c",
+    linkerly: "#1b2640",
+    ebbly: "#243118",
+    levels: ["#23272e", "#3d434e", "#6b7280", "#a9afbb", "#f2f3f5"],
+  },
 };
+let C = THEMES.light;
 
 const sans = await b64("fonts/google-sans-flex.woff2");
 const mono = await b64("fonts/jetbrains-mono.woff2");
@@ -36,7 +55,8 @@ text{font-family:'GSF',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-ser
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const svg = (w, h, label, body) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}"><title>${esc(label)}</title>${STYLE}${body}</svg>\n`;
-const out = (name, content) => writeFile(here(`../assets/${name}`), content);
+const out = (name, content) =>
+  writeFile(here(`../assets/${name.replace(".svg", `${C.suffix}.svg`)}`), content);
 
 // --- Static images -------------------------------------------------------
 
@@ -83,7 +103,9 @@ ${lines.map((t, i) => `<text x="40" y="${206 + i * 29}" font-size="21" fill="${C
 }
 
 async function studio() {
-  const logo = await b64("img/amurot.svg");
+  // The mark is drawn in ink, so it takes the theme's ink colour.
+  const mark = (await readFile(here("img/amurot.svg"), "utf8")).replaceAll("#231f20", C.ink);
+  const logo = Buffer.from(mark).toString("base64");
   return svg(
     1200,
     136,
@@ -127,7 +149,6 @@ async function buildStatic() {
 
 // --- Contributions card --------------------------------------------------
 
-const LEVELS = ["#e4e6eb", "#b4b9c4", "#7d8492", "#454b58", C.ink];
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const plural = (n, word) => `${n.toLocaleString("en-US")} ${word}${n === 1 ? "" : "s"}`;
 
@@ -145,13 +166,18 @@ function streaks(days) {
   return { current, longest };
 }
 
-async function buildGithub() {
+async function loadDays() {
   const res = await fetch(`https://github-contributions-api.jogruber.de/v4/${USER}?y=last`, {
     signal: AbortSignal.timeout(20000),
   });
   if (!res.ok) throw new Error(`contributions: HTTP ${res.status}`);
   const days = (await res.json()).contributions;
   if (!Array.isArray(days) || days.length < 300) throw new Error("contributions: unexpected data");
+  return days;
+}
+
+async function buildGithub(days) {
+  const LEVELS = C.levels;
 
   const total = days.reduce((sum, d) => sum + d.count, 0);
   const { current, longest } = streaks(days);
@@ -204,12 +230,16 @@ ${labels.join("\n")}
 ${cells.join("")}
 <text x="${legendX - 12}" y="${Y0 + 7 * STEP + 26}" text-anchor="end" font-size="16" fill="${C.dim}">Less</text>
 ${LEVELS.map((c, i) => `<rect x="${legendX + i * STEP}" y="${Y0 + 7 * STEP + 12}" width="${CELL}" height="${CELL}" rx="4" fill="${c}"/>`).join("")}
-<text x="46" y="${Y0 + 7 * STEP + 26}" font-size="16" fill="${C.dim}">Each square is a day. Darker means more.</text>`,
+<text x="46" y="${Y0 + 7 * STEP + 26}" font-size="16" fill="${C.dim}">Each square is a day. ${C.suffix ? "Brighter" : "Darker"} means more.</text>`,
     ),
   );
-  console.log(`[github] ${total} contributions, streak ${current}, longest ${longest}`);
 }
 
 const only = process.argv[2];
-if (only !== "github") await buildStatic();
-await buildGithub();
+const days = await loadDays();
+for (const theme of Object.values(THEMES)) {
+  C = theme;
+  if (only !== "github") await buildStatic();
+  await buildGithub(days);
+}
+console.log(`[profile] drew ${only === "github" ? "the contributions card" : "all images"} for ${days.length} days`);

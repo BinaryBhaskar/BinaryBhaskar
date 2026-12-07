@@ -1,12 +1,12 @@
 <a href="https://bhaskar.amurot.com">
-  <img src="./assets/banner.svg" width="100%" alt="Bhaskar Patel builds Android apps that keep your data on your phone. Android developer and founder of Amurot. Linkerly and Ebbly are live on Google Play." />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" /><img src="./assets/banner.svg" width="100%" alt="Bhaskar Patel builds Android apps that keep your data on your phone. Android developer and founder of Amurot. Linkerly and Ebbly are live on Google Play." /></picture>
 </a>
 
 <p>
-  <a href="https://bhaskar.amurot.com"><img src="./assets/btn-website.svg" height="42" alt="Website: bhaskar.amurot.com" /></a>
-  <a href="https://bhaskar.amurot.com/BhaskarPatelResume.pdf"><img src="./assets/btn-resume.svg" height="42" alt="Resume" /></a>
-  <a href="https://linkedin.com/in/binarybhaskar"><img src="./assets/btn-linkedin.svg" height="42" alt="LinkedIn" /></a>
-  <a href="mailto:bhaskar@amurot.com"><img src="./assets/btn-email.svg" height="42" alt="Email" /></a>
+  <a href="https://bhaskar.amurot.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-website-dark.svg" /><img src="./assets/btn-website.svg" height="42" alt="Website: bhaskar.amurot.com" /></picture></a>
+  <a href="https://bhaskar.amurot.com/BhaskarPatelResume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-resume-dark.svg" /><img src="./assets/btn-resume.svg" height="42" alt="Resume" /></picture></a>
+  <a href="https://linkedin.com/in/binarybhaskar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><img src="./assets/btn-linkedin.svg" height="42" alt="LinkedIn" /></picture></a>
+  <a href="mailto:bhaskar@amurot.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><img src="./assets/btn-email.svg" height="42" alt="Email" /></picture></a>
 </p>
 
 I'm Bhaskar, an Android developer from Raigarh, India. I write Kotlin, design in Jetpack Compose, and care most about software that stays out of your way.
@@ -16,10 +16,10 @@ I founded [Amurot](https://amurot.com) to make calm, private tools. Two of them 
 ## Apps
 
 <p>
-  <a href="https://linkerly.amurot.com"><img src="./assets/card-linkerly.svg" width="49%" alt="Linkerly: a private bookmark manager. Save links from any app and find them offline." /></a>
-  <a href="https://ebbly.amurot.com"><img src="./assets/card-ebbly.svg" width="49%" alt="Ebbly: a subscription tracker. Reminders before every renewal, in your own currency." /></a>
+  <a href="https://linkerly.amurot.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-linkerly-dark.svg" /><img src="./assets/card-linkerly.svg" width="49%" alt="Linkerly: a private bookmark manager. Save links from any app and find them offline." /></picture></a>
+  <a href="https://ebbly.amurot.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ebbly-dark.svg" /><img src="./assets/card-ebbly.svg" width="49%" alt="Ebbly: a subscription tracker. Reminders before every renewal, in your own currency." /></picture></a>
 </p>
-<a href="https://amurot.com"><img src="./assets/card-amurot.svg" width="100%" alt="Amurot: the independent studio behind both apps. Calm, private software for Android." /></a>
+<a href="https://amurot.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-amurot-dark.svg" /><img src="./assets/card-amurot.svg" width="100%" alt="Amurot: the independent studio behind both apps. Calm, private software for Android." /></picture></a>
 
 Get [Linkerly](https://play.google.com/store/apps/details?id=com.amurot.linkerly) and [Ebbly](https://play.google.com/store/apps/details?id=com.amurot.ebbly) on Google Play. Amurot is also on [YouTube](https://www.youtube.com/@amurotlabs) and [GitHub](https://github.com/amurot-labs).
 
@@ -35,7 +35,7 @@ Get [Linkerly](https://play.google.com/store/apps/details?id=com.amurot.linkerly
 ## On GitHub
 
 <a href="https://github.com/BinaryBhaskar?tab=overview">
-  <img src="./assets/github.svg" width="100%" alt="My GitHub contributions over the last year, with current and longest streak." />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/github-dark.svg" /><img src="./assets/github.svg" width="100%" alt="My GitHub contributions over the last year, with current and longest streak." /></picture>
 </a>
 
 Want to build something together? Write to [bhaskar@amurot.com](mailto:bhaskar@amurot.com).
