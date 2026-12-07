@@ -1,5 +1,5 @@
 <a href="https://bhaskar.amurot.com">
-  <img src="./assets/banner.svg" width="100%" alt="Bhaskar Patel. Android Developer, Product Builder, Founder @ Amurot" />
+  <img src="./assets/banner.svg" width="100%" alt="Bhaskar Patel builds Android apps that keep your data on your phone. Android developer and founder of Amurot. Linkerly and Ebbly are live on Google Play." />
 </a>
 
 <p>
@@ -9,39 +9,33 @@
   <a href="mailto:bhaskar@amurot.com"><img src="./assets/btn-email.svg" height="42" alt="Email" /></a>
 </p>
 
-<img src="./assets/section-about.svg" width="100%" alt="01. About" />
+I'm Bhaskar, an Android developer from Raigarh, India. I write Kotlin, design in Jetpack Compose, and care most about software that stays out of your way.
 
-I'm **Bhaskar**, an Android developer and product builder from Raigarh, India. Most of my time goes into writing **Kotlin**, designing with **Jetpack Compose**, and figuring out how to make software feel effortless.
+I founded [Amurot](https://amurot.com) to make calm, private tools. Two of them are on Google Play: [Linkerly](https://linkerly.amurot.com) and [Ebbly](https://ebbly.amurot.com). I also won the Smart India Hackathon 2025 national final with Team Data CodeBlitz.
 
-I founded **[Amurot](https://amurot.com)** to build calm, fast tools that solve real problems, with two apps live on Google Play: **[Ebbly](https://ebbly.amurot.com)** and **[Linkerly](https://linkerly.amurot.com)**. I'm also a **Smart India Hackathon 2025 national winner** with Team Data CodeBlitz.
-
-<img src="./assets/highlights.svg" width="100%" alt="Highlights: SIH 2025 National Winner, Ebbly and Linkerly live on Google Play, Founder of Amurot, B.Tech IT at GGV" />
-
-<img src="./assets/section-building.svg" width="100%" alt="02. Building" />
+## Apps
 
 <p>
-  <a href="https://ebbly.amurot.com"><img src="./assets/card-ebbly.svg" width="49%" alt="Ebbly: a private subscription and bill tracker for Android" /></a>
-  <a href="https://linkerly.amurot.com"><img src="./assets/card-linkerly.svg" width="49%" alt="Linkerly: a private, local-first bookmark manager for Android" /></a>
+  <a href="https://linkerly.amurot.com"><img src="./assets/card-linkerly.svg" width="49%" alt="Linkerly: a private bookmark manager. Save links from any app and find them offline." /></a>
+  <a href="https://ebbly.amurot.com"><img src="./assets/card-ebbly.svg" width="49%" alt="Ebbly: a subscription tracker. Reminders before every renewal, in your own currency." /></a>
 </p>
-<p>
-  <a href="https://amurot.com"><img src="./assets/card-amurot.svg" width="49%" alt="Amurot: an independent software studio" /></a>
-</p>
+<a href="https://amurot.com"><img src="./assets/card-amurot.svg" width="100%" alt="Amurot: the independent studio behind both apps. Calm, private software for Android." /></a>
 
-<sub>Get Ebbly on <a href="https://play.google.com/store/apps/details?id=com.amurot.ebbly">Google Play</a> · Get Linkerly on <a href="https://play.google.com/store/apps/details?id=com.amurot.linkerly">Google Play</a> · Amurot on <a href="https://www.youtube.com/@amurotlabs">YouTube</a> and <a href="https://github.com/amurot-labs">GitHub</a></sub>
+Get [Linkerly](https://play.google.com/store/apps/details?id=com.amurot.linkerly) and [Ebbly](https://play.google.com/store/apps/details?id=com.amurot.ebbly) on Google Play. Amurot is also on [YouTube](https://www.youtube.com/@amurotlabs) and [GitHub](https://github.com/amurot-labs).
 
-<img src="./assets/section-stack.svg" width="100%" alt="03. Stack" />
+## What I work with
 
-<img src="./assets/stack.svg" width="100%" alt="Languages: Kotlin, Java, C++, Python, SQL. Android: Jetpack Compose, Material 3, Android SDK, Coroutines, Flow, Hilt, Room, MVVM. Architecture: Clean Architecture, Offline-first, REST APIs, UI/UX Design. Tooling: Android Studio, Gradle, Git, GitHub, Firebase, Figma, Linux." />
+| | |
+| :-- | :-- |
+| Languages | Kotlin, Java, C++, Python, SQL |
+| Android | Jetpack Compose, Material 3, Kotlin Multiplatform, Coroutines and Flow, Koin, Room |
+| Approach | Clean architecture, offline first, MVVM |
+| Tools | Android Studio, Gradle, Git, Firebase, Figma |
 
-<img src="./assets/section-signal.svg" width="100%" alt="04. Signal" />
+## On GitHub
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=BinaryBhaskar&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&custom_title=GitHub%20Stats&bg_color=07070a&title_color=ff2056&icon_color=8b5cf6&text_color=ededf0&ring_color=ff2056&border_color=24242c&border_radius=20&card_width=460" width="49%" alt="Bhaskar's GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=BinaryBhaskar&background=07070A&border=24242C&stroke=24242C&ring=FF2056&fire=FF8A3D&currStreakNum=EDEDF0&sideNums=EDEDF0&currStreakLabel=FF2056&sideLabels=9A9AA6&dates=5C5C66&border_radius=20&card_width=460" width="49%" alt="Bhaskar's GitHub streak" />
-</p>
-
-<br />
-
-<a href="mailto:bhaskar@amurot.com">
-  <img src="./assets/footer.svg" width="100%" alt="Let's build something calm and fast. bhaskar@amurot.com" />
+<a href="https://github.com/BinaryBhaskar?tab=overview">
+  <img src="./assets/github.svg" width="100%" alt="My GitHub contributions over the last year, with current and longest streak." />
 </a>
+
+Want to build something together? Write to [bhaskar@amurot.com](mailto:bhaskar@amurot.com).

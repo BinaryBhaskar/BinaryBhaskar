@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #090b10;
+      }
+
+      .cls-2 {
+        fill: #1b66ff;
+      }
+
+      .cls-3 {
+        fill: #fbfbfb;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2" data-name="Layer 2">
+    <rect class="cls-1" width="1024" height="1024"/>
+  </g>
+  <g id="Layer">
+    <g id="BookmarkIcon">
+      <polygon class="cls-3" points="288 240 608 240 608 176 288 176 224 176 224 848 288 848 352 848 352 784 288 784 288 240"/>
+      <rect class="cls-3" x="672" y="176" width="64" height="64"/>
+      <rect class="cls-3" x="736" y="240" width="64" height="64"/>
+      <rect class="cls-3" x="352" y="720" width="64" height="64"/>
+      <rect class="cls-3" x="416" y="656" width="64" height="64"/>
+      <rect class="cls-3" x="480" y="592" width="64" height="64"/>
+      <rect class="cls-3" x="544" y="656" width="64" height="64"/>
+      <rect class="cls-3" x="608" y="720" width="64" height="64"/>
+      <polygon class="cls-3" points="736 784 672 784 672 848 736 848 800 848 800 368 736 368 736 784"/>
+    </g>
+    <g id="EmptyCrosshair">
+      <rect class="cls-2" x="672" y="368" width="64" height="64"/>
+      <rect class="cls-2" x="608" y="304" width="64" height="64"/>
+      <rect class="cls-2" x="544" y="368" width="64" height="64"/>
+      <rect class="cls-2" x="608" y="432" width="64" height="64"/>
+    </g>
+  </g>
+</svg>
